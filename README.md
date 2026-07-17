@@ -31,18 +31,6 @@ Blender addon for importing/exporting .mod models from Monster Hunter 3G, 4G, XX
 - **导出**：选中要修改的网格 → File → Export → 选择模板文件（原始 .mod）→ 保存
 - 支持顶点权重、UV、法线、切线
 
-## 🎮 Mod 管理器（独立工具）
-
-```bash
-python mod_manager.py
-```
-
-功能：
-- 解析 .arc 文件结构，列出所有文件路径
-- 勾选需要替换武器序号的路径
-- 批量生成 pl_{type}{num:03d}.arc 到 Citra mod 目录
-- 支持全局替换和路径选择替换两种模式
-
 > ⚠ 注意：本项目的部分代码由 AI 辅助生成（opencode + Claude），核心逆向工作由 Seth VanHeulen、Aman 及 3ds Max 社区完成。
 
 ## 🙏 致谢
